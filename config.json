@@ -1,0 +1,14 @@
+{
+  "work_interval_minutes": 45,
+  "camera_index": 0,
+  "exercises": ["arms_up", "stretch_left", "stretch_right", "neck_left", "neck_right"],
+  "hold_seconds": {
+    "arms_up": 3,
+    "stretch_left": 2,
+    "stretch_right": 2,
+    "neck_left": 2,
+    "neck_right": 2
+  },
+  "detection_confidence": 0.6,
+  "show_skeleton": true
+}
